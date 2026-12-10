@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Browse Artworks | Artistry Hub</title>
+
+    <link rel="stylesheet" href="./css/browse-artworks.css">
+</head>
+
+<body>
+
+    <header class="browse-navbar">
+
+        <div class="logo">
+            Artistry<span>Hub</span>
+        </div>
+
+        <a href="./buyer-dashboard.html">
+            ← Back to Dashboard
+        </a>
+
+    </header>
+
+
+    <main class="browse-container">
+
+        <div class="page-header">
+
+            <h1>
+                Explore Artworks 🎨
+            </h1>
+
+            <p>
+                Discover unique artwork from talented artists.
+            </p>
+
+        </div>
+
+
+        <!-- Search and Filter -->
+
+        <div class="filter-section">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search artwork..."
+            >
+
+
+            <select id="categoryFilter">
+
+                <option value="all">
+                    All Categories
+                </option>
+
+                <option value="Painting">
+                    Painting
+                </option>
+
+                <option value="Digital Art">
+                    Digital Art
+                </option>
+
+                <option value="Sketch">
+                    Sketch
+                </option>
+
+                <option value="Photography">
+                    Photography
+                </option>
+
+                <option value="Sculpture">
+                    Sculpture
+                </option>
+
+                <option value="Other">
+                    Other
+                </option>
+
+            </select>
+            <select id="sortFilter">
+
+    <option value="newest">
+        Newest
+    </option>
+
+    <option value="priceLow">
+        Price: Low to High
+    </option>
+
+    <option value="priceHigh">
+        Price: High to Low
+    </option>
+
+</select>
+
+        </div>
+
+
+        <div
+            id="artworksContainer"
+            class="artworks-grid"
+        >
+
+        </div>
+
+    </main>
+
+
+    <script src="./js/browse-artworks.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Artist Dashboard | Artistry Hub</title>
+
+    <link rel="stylesheet" href="./css/dashboard.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <div class="logo">
+                Artistry<span>Hub</span>
+            </div>
+
+            <div class="artist-profile">
+
+                <div class="profile-icon">
+                    🎨
+                </div>
+
+                <h3 id="artistName">
+                    Artist
+                </h3>
+
+                <p>
+                    Artist Account
+                </p>
+
+            </div>
+
+
+            <nav class="sidebar-menu">
+
+                <a href="#" class="active">
+                    📊 Dashboard
+                </a>
+
+                <a href="./upload-artwork.html">
+                    🎨 Upload Artwork
+                </a>
+
+                <a href="./manage-artworks.html">
+                    🖼️ Manage Artworks
+                </a>
+
+               <a href="./artist-orders.html">
+    💰 Track Sales
+</a>
+
+                <a href="./update-profile.html">
+    👤 Update Profile
+</a>
+
+            </nav>
+
+
+            <button
+                class="logout-btn"
+                onclick="logout()"
+            >
+                🚪 Logout
+            </button>
+
+        </aside>
+
+
+        <!-- Main Content -->
+
+        <main class="main-content">
+
+            <header class="dashboard-header">
+
+                <div>
+
+                    <h1>
+                        Welcome back, <span id="welcomeName">
+                            Artist
+                        </span> 👋
+                    </h1>
+
+                    <p>
+                        Manage your artwork and track your creative journey.
+                    </p>
+
+                </div>
+
+            </header>
+
+
+            <!-- Statistics -->
+
+            <section class="stats-container">
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">
+                        🎨
+                    </div>
+
+                    <div>
+
+                        <p>
+                            Total Artworks
+                        </p>
+
+                        <h2 id="totalArtworks">
+                            0
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">
+                        💰
+                    </div>
+
+                    <div>
+
+                        <p>
+                            Total Sales
+                        </p>
+
+                        <h2 id="totalSales">
+                            0
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">
+                        📈
+                    </div>
+
+                    <div>
+
+                        <p>
+                            Total Revenue
+                        </p>
+
+                        <h2 id="totalRevenue">
+                            ₹0
+                        </h2>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Quick Actions -->
+
+            <section class="quick-actions">
+
+                <h2>
+                    Quick Actions
+                </h2>
+
+
+                <div class="action-container">
+
+                    <a
+                        href="./upload-artwork.html"
+                        class="action-card"
+                    >
+
+                        <div class="action-icon">
+                            🎨
+                        </div>
+
+                        <h3>
+                            Upload Artwork
+                        </h3>
+
+                        <p>
+                            Add a new artwork to your collection.
+                        </p>
+
+                    </a>
+
+
+                    <a
+                        href="./manage-artworks.html"
+                        class="action-card"
+                    >
+
+                        <div class="action-icon">
+                            🖼️
+                        </div>
+
+                        <h3>
+                            Manage Artworks
+                        </h3>
+
+                        <p>
+                            View and manage your uploaded artworks.
+                        </p>
+
+                    </a>
+
+
+                    <a
+    href="./artist-orders.html"
+    class="action-card"
+>
+
+    <div class="action-icon">
+        📦
+    </div>
+
+    <h3>
+        Orders & Sales
+    </h3>
+
+    <p>
+        View orders for your artworks.
+    </p>
+
+</a>
+
+                </div>
+
+            </section>
+
+
+            <!-- Recent Activity -->
+
+            <section class="recent-section">
+
+                <h2>
+                    Recent Activity
+                </h2>
+
+                <div
+                    id="recentActivity"
+                    class="empty-state"
+                >
+
+                    <div>
+                        🎨
+                    </div>
+
+                    <h3>
+                        No artworks yet
+                    </h3>
+
+                    <p>
+                        Start by uploading your first artwork.
+                    </p>
+
+                    <a
+                        href="./upload-artwork.html"
+                        class="upload-btn"
+                    >
+                        Upload Artwork
+                    </a>
+
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <script src="./js/artist.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,273 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f5f0;
+    color: #222;
+}
+
+
+.register-container {
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 40px 20px;
+}
+
+
+.register-card {
+    width: 100%;
+    max-width: 500px;
+
+    background: white;
+
+    padding: 40px;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+
+.form-header {
+    text-align: center;
+
+    margin-bottom: 30px;
+}
+
+
+.artist-icon {
+    font-size: 45px;
+
+    margin-bottom: 10px;
+}
+
+
+.form-header h1 {
+    font-size: 30px;
+
+    margin-bottom: 10px;
+}
+
+
+.form-header p {
+    color: #777;
+
+    font-size: 14px;
+}
+
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+
+.form-group label {
+    display: block;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    margin-bottom: 8px;
+}
+
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+
+    padding: 13px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 6px;
+
+    font-size: 14px;
+
+    outline: none;
+}
+
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #c26d4d;
+
+    box-shadow:
+        0 0 0 3px rgba(194, 109, 77, 0.1);
+}
+
+
+.form-group textarea {
+    resize: vertical;
+}
+
+
+.submit-btn {
+    width: 100%;
+
+    padding: 14px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    background: #c26d4d;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+.submit-btn:hover {
+    background: #a9573d;
+}
+
+
+.login-text {
+    text-align: center;
+
+    margin-top: 25px;
+
+    color: #666;
+
+    font-size: 14px;
+}
+
+
+.login-text a {
+    color: #c26d4d;
+
+    font-weight: bold;
+
+    text-decoration: none;
+}
+.role-page {
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 40px 20px;
+}
+
+
+.role-container {
+    width: 100%;
+    max-width: 850px;
+
+    text-align: center;
+}
+
+
+.role-header {
+    margin-bottom: 40px;
+}
+
+
+.role-header h1 {
+    font-size: 35px;
+
+    margin-bottom: 12px;
+}
+
+
+.role-header p {
+    color: #777;
+}
+
+
+.role-cards {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 25px;
+}
+
+
+.role-card {
+    padding: 40px 30px;
+
+    background: white;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.08);
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+.role-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+
+.role-icon {
+    font-size: 55px;
+
+    margin-bottom: 15px;
+}
+
+
+.role-card h2 {
+    margin-bottom: 15px;
+}
+
+
+.role-card p {
+    color: #777;
+
+    line-height: 1.6;
+
+    margin-bottom: 25px;
+}
+
+
+.role-card button {
+    border: none;
+
+    padding: 12px 25px;
+
+    background: #c26d4d;
+
+    color: white;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+}
+
+
+@media (max-width: 650px) {
+
+    .role-cards {
+        grid-template-columns: 1fr;
+    }
+
+}

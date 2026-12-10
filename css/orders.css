@@ -1,0 +1,212 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+
+    background: #f8f5f0;
+
+    color: #222;
+}
+
+
+.orders-navbar {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 20px 50px;
+
+    background: white;
+
+    border-bottom: 1px solid #eee;
+}
+
+
+.logo {
+    font-size: 24px;
+
+    font-weight: bold;
+}
+
+
+.logo span {
+    color: #c26d4d;
+}
+
+
+.orders-navbar a {
+    color: #c26d4d;
+
+    text-decoration: none;
+}
+
+
+.orders-container {
+    max-width: 1000px;
+
+    margin: auto;
+
+    padding: 50px 25px;
+}
+
+
+.page-header {
+    margin-bottom: 35px;
+}
+
+
+.page-header h1 {
+    font-size: 35px;
+
+    margin-bottom: 10px;
+}
+
+
+.page-header p {
+    color: #777;
+}
+
+
+.orders-list {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+}
+
+
+.order-card {
+    display: flex;
+
+    align-items: center;
+
+    gap: 25px;
+
+    padding: 20px;
+
+    background: white;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+
+.order-card img {
+    width: 130px;
+
+    height: 130px;
+
+    object-fit: cover;
+
+    border-radius: 8px;
+}
+
+
+.order-info {
+    flex: 1;
+}
+
+
+.order-info h2 {
+    margin-bottom: 12px;
+}
+
+
+.order-info p {
+    color: #777;
+
+    margin-bottom: 7px;
+}
+
+
+.order-status {
+    text-align: right;
+}
+
+
+.order-status h3 {
+    color: #c26d4d;
+
+    font-size: 22px;
+
+    margin-bottom: 12px;
+}
+
+
+.order-status span {
+    display: inline-block;
+
+    padding: 6px 12px;
+
+    border-radius: 15px;
+
+    background: #fff0d5;
+
+    color: #a66b00;
+
+    font-size: 13px;
+}
+
+
+.empty-orders {
+    text-align: center;
+
+    background: white;
+
+    padding: 80px 20px;
+
+    border-radius: 12px;
+}
+
+
+.empty-orders h2 {
+    margin-bottom: 15px;
+}
+
+
+.empty-orders p {
+    color: #777;
+
+    margin-bottom: 25px;
+}
+
+
+.empty-orders a {
+    display: inline-block;
+
+    padding: 12px 25px;
+
+    background: #c26d4d;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 6px;
+}
+
+
+@media (max-width: 700px) {
+
+    .order-card {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+
+    .order-status {
+        text-align: left;
+    }
+
+}

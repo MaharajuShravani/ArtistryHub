@@ -1,0 +1,203 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f5f0;
+    color: #222;
+}
+
+/* Navbar */
+
+.wishlist-navbar {
+    height: 70px;
+    background: white;
+    padding: 0 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #c26d4d;
+}
+
+.wishlist-navbar a {
+    text-decoration: none;
+    color: #c26d4d;
+    font-weight: bold;
+}
+
+/* Main */
+
+.wishlist-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 45px 25px;
+}
+
+.page-header {
+    margin-bottom: 30px;
+}
+
+.page-header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.page-header p {
+    color: #777;
+}
+
+/* Wishlist Grid */
+
+.wishlist-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* Card */
+
+.wishlist-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
+}
+
+.wishlist-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Image */
+
+.wishlist-card img {
+    width: 100%;
+    height: 260px;
+
+    object-fit: cover;
+    display: block;
+}
+
+/* Content */
+
+.wishlist-content {
+    padding: 18px;
+}
+
+.wishlist-content h2 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.wishlist-content p {
+    color: #777;
+    margin-bottom: 12px;
+}
+
+.wishlist-content h3 {
+    color: #c26d4d;
+    margin-bottom: 18px;
+}
+
+/* Buttons */
+
+.wishlist-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.wishlist-actions a,
+.wishlist-actions button {
+    flex: 1;
+    padding: 10px;
+
+    border-radius: 6px;
+    text-align: center;
+
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.wishlist-actions a {
+    background: #c26d4d;
+    color: white;
+    text-decoration: none;
+}
+
+.wishlist-actions button {
+    background: white;
+    color: #c26d4d;
+
+    border: 1px solid #c26d4d;
+}
+
+/* Empty Wishlist */
+
+.empty-wishlist {
+    grid-column: 1 / -1;
+
+    background: white;
+    padding: 60px;
+
+    text-align: center;
+    border-radius: 12px;
+}
+
+.empty-wishlist h2 {
+    margin-bottom: 12px;
+}
+
+.empty-wishlist p {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.empty-wishlist a {
+    display: inline-block;
+
+    padding: 12px 22px;
+
+    background: #c26d4d;
+    color: white;
+
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+
+    .wishlist-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .wishlist-navbar {
+        padding: 0 20px;
+    }
+
+    .wishlist-grid {
+        grid-template-columns: 1fr;
+    }
+
+}

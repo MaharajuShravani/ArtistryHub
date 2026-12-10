@@ -1,0 +1,192 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f5f0;
+    color: #222;
+}
+
+
+.details-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 50px;
+
+    background: white;
+    border-bottom: 1px solid #eee;
+}
+
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+
+.logo span {
+    color: #c26d4d;
+}
+
+
+.details-navbar a {
+    color: #c26d4d;
+    text-decoration: none;
+}
+
+
+.details-container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 25px;
+}
+
+
+.details-card {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 50px;
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+
+.image-section img {
+    width: 100%;
+    height: 500px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+}
+
+
+.info-section {
+    padding: 30px 0;
+}
+
+
+.category {
+    display: inline-block;
+
+    padding: 6px 12px;
+
+    border-radius: 15px;
+
+    background: #f0ddd4;
+
+    color: #a9573a;
+
+    font-size: 14px;
+}
+
+
+.info-section h1 {
+    font-size: 40px;
+
+    margin: 20px 0 10px;
+}
+
+
+.artist-name {
+    color: #777;
+
+    margin-bottom: 30px;
+}
+
+
+.description {
+    line-height: 1.7;
+
+    color: #555;
+
+    margin-bottom: 30px;
+}
+
+
+.price {
+    font-size: 30px;
+
+    font-weight: bold;
+
+    color: #c26d4d;
+
+    margin-bottom: 30px;
+}
+
+
+.action-buttons {
+    display: flex;
+
+    gap: 15px;
+}
+
+
+.action-buttons button {
+    padding: 13px 20px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    font-size: 15px;
+}
+
+
+.wishlist-btn {
+    background: #f0ddd4;
+    color: #a9573a;
+}
+
+
+.buy-btn {
+    background: #c26d4d;
+    color: white;
+}
+
+
+.not-found {
+    text-align: center;
+
+    padding: 80px;
+
+    background: white;
+
+    border-radius: 12px;
+}
+
+
+@media (max-width: 800px) {
+
+    .details-card {
+        grid-template-columns: 1fr;
+    }
+
+
+    .image-section img {
+        height: 350px;
+    }
+
+
+    .info-section h1 {
+        font-size: 30px;
+    }
+
+}

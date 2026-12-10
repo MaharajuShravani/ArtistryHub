@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Upload Artwork | Artistry Hub</title>
+
+    <link rel="stylesheet" href="./css/upload-artwork.css">
+</head>
+
+<body>
+
+    <div class="upload-page">
+
+        <div class="upload-container">
+
+            <div class="page-header">
+
+                <a href="./artist-dashboard.html" class="back-btn">
+                    ← Back to Dashboard
+                </a>
+
+                <h1>Upload Artwork</h1>
+
+                <p>
+                    Share your creativity with the Artistry Hub community.
+                </p>
+
+            </div>
+
+
+            <form id="artworkForm">
+
+                <!-- Artwork Image -->
+
+                <div class="form-group">
+
+                    <label for="artworkImage">
+                        Artwork Image
+                    </label>
+
+                    <input
+                        type="file"
+                        id="artworkImage"
+                        accept="image/*"
+                        required
+                    >
+
+                    <small>
+                        Upload a clear image of your artwork.
+                    </small>
+
+                </div>
+
+
+                <!-- Artwork Title -->
+
+                <div class="form-group">
+
+                    <label for="artworkTitle">
+                        Artwork Title
+                    </label>
+
+                    <input
+                        type="text"
+                        id="artworkTitle"
+                        placeholder="Enter artwork title"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Description -->
+
+                <div class="form-group">
+
+                    <label for="artworkDescription">
+                        Description
+                    </label>
+
+                    <textarea
+                        id="artworkDescription"
+                        placeholder="Tell us about your artwork"
+                        rows="5"
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <!-- Category -->
+
+                <div class="form-group">
+
+                    <label for="artworkCategory">
+                        Category
+                    </label>
+
+                    <select
+                        id="artworkCategory"
+                        required
+                    >
+
+                        <option value="">
+                            Select a category
+                        </option>
+
+                        <option value="Painting">
+                            Painting
+                        </option>
+
+                        <option value="Digital Art">
+                            Digital Art
+                        </option>
+
+                        <option value="Sketch">
+                            Sketch
+                        </option>
+
+                        <option value="Photography">
+                            Photography
+                        </option>
+
+                        <option value="Sculpture">
+                            Sculpture
+                        </option>
+
+                        <option value="Other">
+                            Other
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Price -->
+
+                <div class="form-group">
+
+                    <label for="artworkPrice">
+                        Price (₹)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="artworkPrice"
+                        placeholder="Enter price"
+                        min="0"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Buttons -->
+
+                <div class="button-container">
+
+                    <a
+                        href="./artist-dashboard.html"
+                        class="cancel-btn"
+                    >
+                        Cancel
+                    </a>
+
+                    <button
+                        type="submit"
+                        class="submit-btn"
+                    >
+                        Upload Artwork
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <script src="./js/artwork.js"></script>
+
+</body>
+
+</html>

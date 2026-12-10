@@ -1,0 +1,185 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f5f0;
+    color: #222;
+}
+
+
+.upload-page {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+
+    padding: 40px 20px;
+}
+
+
+.upload-container {
+    width: 100%;
+    max-width: 750px;
+
+    background: white;
+
+    padding: 40px;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+
+.back-btn {
+    text-decoration: none;
+    color: #c26d4d;
+
+    font-size: 15px;
+}
+
+
+.page-header {
+    margin: 25px 0 35px;
+}
+
+
+.page-header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+
+.page-header p {
+    color: #777;
+}
+
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+
+.form-group label {
+    display: block;
+
+    font-weight: bold;
+
+    margin-bottom: 8px;
+}
+
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+
+    width: 100%;
+
+    padding: 13px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 6px;
+
+    font-size: 15px;
+
+    outline: none;
+}
+
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+
+    border-color: #c26d4d;
+}
+
+
+.form-group textarea {
+    resize: vertical;
+}
+
+
+.form-group small {
+    display: block;
+
+    color: #888;
+
+    margin-top: 7px;
+}
+
+
+.button-container {
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 15px;
+
+    margin-top: 30px;
+}
+
+
+.cancel-btn,
+.submit-btn {
+
+    padding: 13px 25px;
+
+    border-radius: 6px;
+
+    font-size: 15px;
+
+    cursor: pointer;
+
+    text-decoration: none;
+}
+
+
+.cancel-btn {
+    border: 1px solid #ccc;
+
+    color: #555;
+
+    background: white;
+}
+
+
+.submit-btn {
+    border: none;
+
+    color: white;
+
+    background: #c26d4d;
+}
+
+
+.submit-btn:hover {
+    background: #a9573a;
+}
+
+
+@media (max-width: 600px) {
+
+    .upload-container {
+        padding: 25px;
+    }
+
+
+    .button-container {
+        flex-direction: column;
+    }
+
+
+    .cancel-btn,
+    .submit-btn {
+        text-align: center;
+        width: 100%;
+    }
+
+}

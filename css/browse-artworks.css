@@ -1,0 +1,239 @@
+* {
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+
+    background: #f8f5f0;
+
+    color: #222;
+}
+
+
+.browse-navbar {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 20px 50px;
+
+    background: white;
+
+    border-bottom: 1px solid #eee;
+}
+
+
+.logo {
+    font-size: 24px;
+
+    font-weight: bold;
+}
+
+
+.logo span {
+    color: #c26d4d;
+}
+
+
+.browse-navbar a {
+    color: #c26d4d;
+
+    text-decoration: none;
+}
+
+
+.browse-container {
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 45px 25px;
+}
+
+
+.page-header {
+    margin-bottom: 30px;
+}
+
+
+.page-header h1 {
+    font-size: 35px;
+
+    margin-bottom: 10px;
+}
+
+
+.page-header p {
+    color: #777;
+
+    font-size: 17px;
+}
+
+
+.filter-section {
+    display: flex;
+
+    gap: 15px;
+
+    margin-bottom: 35px;
+}
+
+
+.filter-section input,
+.filter-section select {
+    padding: 13px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 6px;
+
+    font-size: 15px;
+
+    outline: none;
+}
+
+
+.filter-section input {
+    flex: 1;
+}
+
+
+.artworks-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+
+.artwork-card {
+    background: white;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
+}
+
+
+.artwork-card:hover {
+    transform: translateY(-5px);
+}
+
+
+.artwork-card img {
+    width: 100%;
+
+    height: 240px;
+
+    object-fit: cover;
+}
+
+
+.artwork-content {
+    padding: 20px;
+}
+
+
+.artwork-content h2 {
+    margin-bottom: 8px;
+}
+
+
+.artist-name {
+    color: #777;
+
+    margin-bottom: 10px;
+}
+
+
+.category {
+    display: inline-block;
+
+    padding: 5px 10px;
+
+    border-radius: 15px;
+
+    background: #f0ddd4;
+
+    color: #a9573a;
+
+    font-size: 13px;
+}
+
+
+.price {
+    color: #c26d4d;
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+    margin: 15px 0;
+}
+
+
+.view-btn {
+    display: block;
+
+    width: 100%;
+
+    padding: 11px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    background: #c26d4d;
+
+    color: white;
+
+    text-align: center;
+
+    text-decoration: none;
+
+    cursor: pointer;
+}
+
+
+.no-artworks {
+    grid-column: 1 / -1;
+
+    text-align: center;
+
+    padding: 80px 20px;
+
+    background: white;
+
+    border-radius: 12px;
+
+    color: #777;
+}
+
+
+@media (max-width: 800px) {
+
+    .artworks-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .filter-section {
+        flex-direction: column;
+    }
+
+}

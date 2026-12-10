@@ -1,0 +1,199 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+
+    background: #f8f5f0;
+
+    color: #222;
+}
+
+
+.page-container {
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 40px 25px;
+}
+
+
+.back-btn {
+    color: #c26d4d;
+
+    text-decoration: none;
+
+    font-size: 16px;
+}
+
+
+.page-header {
+    margin: 30px 0;
+}
+
+
+.page-header h1 {
+    font-size: 35px;
+
+    margin-bottom: 10px;
+}
+
+
+.page-header p {
+    color: #777;
+
+    font-size: 17px;
+}
+
+
+.artworks-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+
+.artwork-card {
+
+    background: white;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+
+.artwork-card img {
+
+    width: 100%;
+
+    height: 230px;
+
+    object-fit: cover;
+}
+
+
+.artwork-content {
+
+    padding: 20px;
+}
+
+
+.artwork-content h2 {
+
+    margin-bottom: 10px;
+}
+
+
+.artwork-content p {
+
+    color: #666;
+
+    margin-bottom: 10px;
+
+    line-height: 1.5;
+}
+
+
+.category {
+
+    display: inline-block;
+
+    padding: 5px 10px;
+
+    background: #f0ddd4;
+
+    color: #a9573a;
+
+    border-radius: 15px;
+
+    font-size: 13px;
+}
+
+
+.price {
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+    color: #c26d4d;
+
+    margin: 15px 0;
+}
+
+
+.action-buttons {
+
+    display: flex;
+
+    gap: 10px;
+}
+
+
+.edit-btn,
+.delete-btn {
+
+    border: none;
+
+    padding: 10px 15px;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    font-size: 14px;
+}
+
+
+.edit-btn {
+
+    background: #e5e5e5;
+
+    color: #333;
+}
+
+
+.delete-btn {
+
+    background: #c26d4d;
+
+    color: white;
+}
+
+
+.no-artworks {
+
+    text-align: center;
+
+    padding: 80px 20px;
+
+    background: white;
+
+    border-radius: 12px;
+
+    color: #777;
+}
+
+
+@media (max-width: 800px) {
+
+    .artworks-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}

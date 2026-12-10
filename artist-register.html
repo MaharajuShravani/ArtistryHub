@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Artist Registration | Artistry Hub</title>
+
+    <link rel="stylesheet" href="./css/auth.css">
+</head>
+
+<body>
+
+    <div class="register-container">
+
+        <div class="register-card">
+
+            <div class="form-header">
+                <div class="artist-icon">🎨</div>
+
+                <h1>Artist Registration</h1>
+
+                <p>
+                    Join Artistry Hub and showcase your creativity
+                </p>
+            </div>
+
+
+            <form id="artistRegistrationForm">
+
+                <div class="form-group">
+
+                    <label for="artistName">
+                        Full Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="artistName"
+                        placeholder="Enter your full name"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="artistEmail">
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="artistEmail"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="artistPhone">
+                        Phone Number
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="artistPhone"
+                        placeholder="Enter your phone number"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="artistPassword">
+                        Password
+                    </label>
+
+                    <input
+                        type="password"
+                        id="artistPassword"
+                        placeholder="Create a password"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="confirmPassword">
+                        Confirm Password
+                    </label>
+
+                    <input
+                        type="password"
+                        id="confirmPassword"
+                        placeholder="Confirm your password"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="artistBio">
+                        About You
+                    </label>
+
+                    <textarea
+                        id="artistBio"
+                        placeholder="Tell us about yourself and your art..."
+                        rows="4"
+                    ></textarea>
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="submit-btn"
+                >
+                    Create Artist Account
+                </button>
+
+            </form>
+
+
+            <p class="login-text">
+
+                Already have an account?
+
+                <a href="./login.html">
+                    Login
+                </a>
+
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <script src="./js/auth.js"></script>
+
+</body>
+
+</html>

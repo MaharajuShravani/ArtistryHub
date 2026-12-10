@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Buyer Dashboard | Artistry Hub</title>
+
+    <link rel="stylesheet" href="./css/buyer-dashboard.css">
+</head>
+
+<body>
+
+    <header class="buyer-navbar">
+
+        <div class="logo">
+            Artistry<span>Hub</span>
+        </div>
+
+        <div class="buyer-info">
+
+            <span>
+                Welcome, <strong id="buyerName"></strong>
+            </span>
+
+            <button onclick="logout()">
+                Logout
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <main class="dashboard-container">
+
+        <section class="welcome-section">
+
+            <h1>
+                Discover Amazing Artwork 🎨
+            </h1>
+
+            <p>
+                Explore unique creations from talented artists.
+            </p>
+
+        </section>
+
+
+        <section class="dashboard-stats">
+
+            <div class="stat-card">
+
+                <h3>
+                    Available Artworks
+                </h3>
+
+                <strong id="totalArtworks">
+                    0
+                </strong>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <h3>
+                    Wishlist
+                </h3>
+
+                <strong id="wishlistCount">
+                    0
+                </strong>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <h3>
+                    Orders
+                </h3>
+
+                <strong id="orderCount">
+                    0
+                </strong>
+
+            </div>
+
+        </section>
+
+
+        <section class="quick-actions">
+
+            <h2>
+                Quick Actions
+            </h2>
+
+            <div class="action-grid">
+
+                <a
+                    href="./browse-artworks.html"
+                    class="action-card"
+                >
+
+                    <div class="action-icon">
+                        🎨
+                    </div>
+
+                    <h3>
+                        Browse Artworks
+                    </h3>
+
+                    <p>
+                        Explore artwork from talented artists.
+                    </p>
+
+                </a>
+
+
+                <a
+                    href="./wishlist.html"
+                    class="action-card"
+                >
+
+                    <div class="action-icon">
+                        ❤️
+                    </div>
+
+                    <h3>
+                        My Wishlist
+                    </h3>
+
+                    <p>
+                        View your favorite artworks.
+                    </p>
+
+                </a>
+
+
+                <a
+                    href="./orders.html"
+                    class="action-card"
+                >
+
+                    <div class="action-icon">
+                        📦
+                    </div>
+
+                    <h3>
+                        My Orders
+                    </h3>
+
+                    <p>
+                        Track your artwork purchases.
+                    </p>
+
+                </a>
+
+
+                <a
+                    href="./buyer-profile.html"
+                    class="action-card"
+                >
+
+                    <div class="action-icon">
+                        👤
+                    </div>
+
+                    <h3>
+                        Update Profile
+                    </h3>
+
+                    <p>
+                        Manage your account details.
+                    </p>
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="./js/buyer-dashboard.js"></script>
+
+</body>
+
+</html>
